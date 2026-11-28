@@ -1,162 +1,157 @@
-
 <!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Renault - świat motoryzacji</title>
-
+    <title>Motoryzacja - Renault</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background-color: #eeeeee;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f9;
             margin: 0;
-            color: #222222;
+            padding: 0;
         }
-
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
         header {
-            background-color: #222222;
-            color: white;
-            text-align: center;
-            padding: 30px;
+            border-bottom: 3px solid #efdf00;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
         }
-
+        h1 {
+            color: #111;
+            margin: 0;
+            font-size: 2.2em;
+        }
         nav {
-            background-color: #444444;
-            text-align: center;
-            padding: 15px;
+            background-color: #111;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+            color: #fff;
         }
-
         nav a {
-            color: white;
+            color: #efdf00;
             text-decoration: none;
-            margin: 20px;
+            margin-right: 20px;
             font-weight: bold;
         }
-
-        main {
-            width: 85%;
-            max-width: 1000px;
-            margin: 30px auto;
+        nav a:hover {
+            text-decoration: underline;
         }
-
-        section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-        }
-
         h2 {
-            color: #d71920;
+            color: #111;
+            border-left: 5px solid #efdf00;
+            padding-left: 12px;
+            margin-top: 35px;
         }
-
         figure {
+            margin: 20px 0;
             text-align: center;
+            background-color: #fafafa;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
         }
-
-        img {
-            width: 80%;
-            max-width: 650px;
-            border-radius: 10px;
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
         }
-
         figcaption {
-            font-style: italic;
             margin-top: 10px;
+            font-style: italic;
+            color: #555;
+            font-size: 0.95em;
         }
-
-        footer {
-            background-color: #222222;
-            color: white;
-            text-align: center;
-            padding: 20px;
+        ul.specs {
+            background-color: #f9f9f9;
+            padding: 15px 35px;
+            border-radius: 6px;
+            border-left: 3px solid #111;
+        }
+        ul.specs li {
+            margin-bottom: 6px;
         }
     </style>
 </head>
-
 <body>
 
+<div class="container">
     <header>
-        <h1>Renault - francuska motoryzacja</h1>
-        <p>Historia, nowoczesność i komfort jazdy</p>
+        <h1>Renault – francuska legenda motoryzacji i innowacji</h1>
     </header>
 
+    <!-- Menu nawigacyjne z odnośnikami do kotwic -->
     <nav>
+        <span>Wybierz model: </span>
         <a href="#auto1">Renault Megane</a>
         <a href="#auto2">Renault Captur</a>
     </nav>
 
-    <main>
+    <section>
+        <p>
+            <strong>Renault</strong> to francuski producent samochodów założony w 1899 roku przez braci Louisa, Marcela 
+            i Fernanda Renault. Firma słynie z produkcji nowoczesnych aut osobowych, dostawczych oraz sportowych, 
+            a także z silnego zaangażowania w rozwój elektromobilności i wyścigów Formuły 1. Modele tej marki 
+            wyróżniają się odważnym designem, wysokim komfortem jazdy oraz praktycznymi rozwiązaniami dla kierowców.
+        </p>
+    </section>
 
-        <section>
-            <h2>O firmie Renault</h2>
+    <!-- Pierwsza kotwica: auto1 -->
+    <section id="auto1">
+        <h2>Renault Megane</h2>
+        
+        <!-- Pierwsze zdjęcie z głównego folderu motoryzacja -->
+        <figure>
+            <img src="megane.jpg" alt="Renault Megane">
+            <figcaption>Renault Megane – popularny kompakt o dynamicznej sylwetce.</figcaption>
+        </figure>
 
-            <p>
-                Renault to francuska firma motoryzacyjna założona
-                w 1899 roku przez braci Renault. Jej siedziba
-                znajduje się we Francji, w miejscowości Boulogne-Billancourt.
-                Firma zajmuje się produkcją samochodów osobowych,
-                dostawczych oraz elektrycznych.
-                Renault jest jedną z najbardziej rozpoznawalnych
-                marek samochodowych w Europie.
-            </p>
-        </section>
+        <p>
+            Renault Megane to flagowy samochód kompaktowy francuskiej marki, produkowany od 1995 roku. 
+            Doczekał się zarówno praktycznych wersji rodzinnych, sportowych odmian R.S., jak i nowoczesnej generacji w pełni elektrycznej.
+        </p>
+        <ul class="specs">
+            <li><strong>Rok produkcji (IV generacja):</strong> od 2016 roku</li>
+            <li><strong>Rodzaj silnika:</strong> benzynowy 1.3 TCe lub wysokoprężny 1.5 Blue dCi</li>
+            <li><strong>Moc maksymalna:</strong> 140 KM (w wersji 1.3 TCe)</li>
+            <li><strong>Przyspieszenie 0–100 km/h:</strong> 9,4 sekundy</li>
+            <li><strong>Prędkość maksymalna:</strong> 205 km/h</li>
+        </ul>
+    </section>
 
-        <section>
+    <!-- Druga kotwica: auto2 -->
+    <section id="auto2">
+        <h2>Renault Captur</h2>
 
-            <h2 id="auto1">Renault Megane</h2>
+        <!-- Drugie zdjęcie z podfolderu Auto -->
+        <figure>
+            <img src="Auto/captur.jpg" alt="Renault Captur">
+            <figcaption>Renault Captur – miejski crossover z charakterystycznym dwukolorowym nadwoziem.</figcaption>
+        </figure>
 
-            <figure>
-                <img src="megane.jpg" alt="Renault Megane">
-                <figcaption>
-                    Renault Megane - nowoczesny samochód osobowy
-                </figcaption>
-            </figure>
-
-            <h3>Informacje o samochodzie:</h3>
-
-            <ul>
-                <li>Rok debiutu: 1995</li>
-                <li>Kraj pochodzenia: Francja</li>
-                <li>Rodzaj nadwozia: hatchback, sedan lub kombi</li>
-                <li>Rodzaj silnika: benzynowy, diesel lub elektryczny</li>
-                <li>Moc: zależna od wersji silnikowej</li>
-                <li>Napęd: przedni</li>
-            </ul>
-
-        </section>
-
-        <section>
-
-            <h2 id="auto2">Renault Captur</h2>
-
-            <figure>
-                <img src="Auto/captur.jpg" alt="Renault Captur">
-                <figcaption>
-                    Renault Captur - miejski SUV
-                </figcaption>
-            </figure>
-
-            <h3>Informacje o samochodzie:</h3>
-
-            <ul>
-                <li>Rok debiutu: 2013</li>
-                <li>Kraj pochodzenia: Francja</li>
-                <li>Rodzaj nadwozia: SUV</li>
-                <li>Rodzaj silnika: benzynowy, diesel lub hybrydowy</li>
-                <li>Moc: zależna od wersji silnikowej</li>
-                <li>Napęd: przedni</li>
-            </ul>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Renault - pasja do motoryzacji</p>
-        <p>Strona wykonana w celach edukacyjnych</p>
-    </footer>
+        <p>
+            Renault Captur to jeden z najpopularniejszych miejskich crossoverów w Europie. 
+            Łączy kompaktowe wymiary ułatwiające parkowanie w mieście z podwyższonym prześwitem oraz przestronnym wnętrzem.
+        </p>
+        <ul class="specs">
+            <li><strong>Rok produkcji (II generacja):</strong> od 2019 roku</li>
+            <li><strong>Rodzaj silnika:</strong> benzynowy 1.3 TCe / hybryda E-Tech</li>
+            <li><strong>Moc maksymalna:</strong> 140–160 KM</li>
+            <li><strong>Przyspieszenie 0–100 km/h:</strong> 8,5 sekundy (wersja 160 KM)</li>
+            <li><strong>Prędkość maksymalna:</strong> 204 km/h</li>
+        </ul>
+    </section>
+</div>
 
 </body>
 </html>
